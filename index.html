@@ -924,6 +924,29 @@ footer {
   footer { justify-content: center; text-align: center; }
   .footer-links { justify-content: center; }
 }
+
+/* Link zum Beitrag auf X */
+.x-post-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 11px;
+  background: var(--card);
+  border: 1px solid var(--accent-border);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.x-post-link:hover, .x-post-link:focus-visible {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.x-post-link .x-arrow { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -938,6 +961,7 @@ footer {
     </div>
     <h1>Lanz + Precht, Folge 276: 56 Minuten im Faktencheck</h1>
     <p class="sub">Förmliche Programmbeschwerde nach § 25 ZDF-Satzung an den ZDF-Fernsehrat | Von Frank Steppat | Stand: 23. Dezember 2026</p>
+    <a class="x-post-link" href="https://x.com/FrankSteppat/status/2135666748800020558">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
   </header>
 
   <aside class="privacy-strip" aria-label="Hinweis zu Datenschutz und Kein Tracking">
