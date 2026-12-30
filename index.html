@@ -947,6 +947,23 @@ footer {
   text-decoration: none;
 }
 .x-post-link .x-arrow { color: var(--accent); }
+
+/* Medium-Artikel (Entwurf header-neu) */
+.kopf-links { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 12px; }
+.kopf-links .x-post-link { margin-top: 0; }
+.medium-link {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 16px;
+  border-radius: 11px; background: var(--accent); border: 1px solid var(--accent); color: #1C1F24;
+  font-weight: 700; font-size: 0.95rem; text-decoration: none;
+}
+.medium-link:hover, .medium-link:focus-visible { background: #e6bd93; border-color: #e6bd93; text-decoration: none; }
+.medium-hinweis {
+  margin: 0 0 22px; padding: 22px 22px; border-radius: 14px; background: var(--card);
+  border: 1px solid var(--accent-border); border-left: 4px solid var(--accent);
+}
+.medium-hinweis h2 { margin: 0 0 8px; font-size: 1.3rem; color: var(--text); }
+.medium-hinweis .medium-link { white-space: nowrap; }
+.medium-hinweis p { margin: 0 0 14px; color: var(--muted, #b8bcc4); max-width: 44em; }
 </style>
 </head>
 <body>
@@ -961,7 +978,10 @@ footer {
     </div>
     <h1>Lanz + Precht, Folge 276: 56 Minuten im Faktencheck</h1>
     <p class="sub">Förmliche Programmbeschwerde nach § 25 ZDF-Satzung an den ZDF-Fernsehrat | Von Frank Steppat | Stand: 23. Dezember 2026</p>
-    <a class="x-post-link" href="https://x.com/FrankSteppat/status/2135666748800020558">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
+    <div class="kopf-links">
+      <a class="x-post-link" href="https://x.com/FrankSteppat/status/2135666748800020558">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
+      <a class="medium-link" href="https://medium.com/@frank.steppat/56-minuten-harald-lesch-96ed5c501b59">Artikel auf Medium lesen <span aria-hidden="true">→</span></a>
+    </div>
   </header>
 
   <aside class="privacy-strip" aria-label="Hinweis zu Datenschutz und Kein Tracking">
@@ -1264,6 +1284,12 @@ footer {
         <span class="dl-meta">UTF-8 mit Zeitstempeln und Links</span>
       </a>
     </div>
+  </section>
+
+  <section class="medium-hinweis" id="medium" aria-labelledby="medium-titel">
+    <h2 id="medium-titel">Mein Artikel zum Thema auf Medium</h2>
+    <p>Mein Artikel „56 Minuten Harald Lesch“ steht auf Medium und prüft sieben Aussagen aus derselben Sendung.</p>
+    <a class="medium-link" href="https://medium.com/@frank.steppat/56-minuten-harald-lesch-96ed5c501b59">Artikel auf Medium lesen <span aria-hidden="true">→</span></a>
   </section>
 
   <section class="legal-section" id="impressum-datenschutz" aria-label="Impressum und Datenschutz">
